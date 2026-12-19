@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "password-strength-checker"
+version = "2.0.0"
+description = "Privacy-focused offline password strength checker"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+password-strength-checker = "password_strength_checker.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["password_strength_checker*"]
